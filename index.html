@@ -91,6 +91,7 @@ section{padding:100px 0;position:relative}
 /* inscrição */
 .pricing{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(290px,100%),1fr));gap:1.8rem}
 .price{border-radius:24px;padding:2.4rem 2rem;text-align:center;border:1px solid var(--line);background:var(--card);display:flex;flex-direction:column}
+body[data-lang="es"] .pricing{max-width:560px;margin-inline:auto}
 .price.featured{background:linear-gradient(var(--card),var(--card)) padding-box,var(--grad) border-box;border:1.5px solid transparent}
 .price h3{font-family:'Rubik',sans-serif;font-weight:700;font-size:1.3rem}
 .price .sub{color:var(--muted);font-size:.88rem;margin-top:.35rem}
@@ -257,7 +258,7 @@ footer .flogo{width:200px;height:170px;margin:0 auto 1.2rem}
       <div class="divider"></div>
     </div>
     <div class="pricing">
-      <div class="price featured reveal">
+      <div class="price featured reveal pt">
         <h3><span class="pt">Inscrição Individual</span><span class="es">Inscripción Individual</span></h3>
         <p class="sub"><span class="pt">Para participantes do Brasil · pagamento via Pix</span><span class="es">Para participantes de Brasil · pago vía Pix</span></p>
         <div class="value">R$ 150</div>
@@ -275,7 +276,7 @@ footer .flogo{width:200px;height:170px;margin:0 auto 1.2rem}
         <p class="sub">Para participantes de fuera de Brasil</p>
         <div class="value">US$ 30</div>
         <ul>
-          <li>Pago por transferencia bancaria en dólares: los datos para el pago están en el formulario de inscripción.</li>
+          <li>Pago al contado por transferencia ACH en dólares (de dólar a dólar): los datos para el pago están en el formulario de inscripción.</li>
           <li>Incluye el acceso a la conferencia durante los dos días.</li>
           <li>Niños hasta 14 años no pagan (indica nombre y edad en el formulario).</li>
         </ul>
@@ -338,7 +339,7 @@ footer .flogo{width:200px;height:170px;margin:0 auto 1.2rem}
         <details><summary>Haverá transmissão ao vivo?</summary><p>Não haverá transmissão ao vivo. O evento será somente presencial.</p></details>
         <details><summary>O que está incluso na inscrição?</summary><p>Está incluso somente o acesso à conferência nos dois dias. A alimentação não está inclusa.</p></details>
         <details><summary>Alimentação</summary><p>O evento acontece no Aurora Shopping. A praça de alimentação fica no 3º andar: basta descer a escada rolante. No shopping também tem o Supermercado Muffato Aurora.</p></details>
-        <details><summary>Moro fora do Brasil. Como pago?</summary><p>A inscrição internacional custa US$ 30, pagos por transferência bancária em dólares. Os dados para o pagamento estão no formulário de inscrição. Se tiver dificuldade com o pagamento, entre em contato pelo WhatsApp <a href="https://wa.me/5543984157529" target="_blank" rel="noopener">+55 43 98415-7529</a> e fale com Mariane Aguilera. Ela vai te ajudar e orientar para concluir a inscrição.</p></details>
+        <details><summary>Moro fora do Brasil. Como pago?</summary><p>A inscrição internacional custa US$ 30, pagos à vista por transferência ACH em dólares (de dólar para dólar). Os dados para o pagamento estão no formulário de inscrição. Se tiver dificuldade com o pagamento, entre em contato pelo WhatsApp <a href="https://wa.me/5543984157529" target="_blank" rel="noopener">+55 43 98415-7529</a> e fale com Mariane Aguilera. Ela vai te ajudar e orientar para concluir a inscrição.</p></details>
         <details><summary>Dúvidas sobre minha inscrição</summary><p>Entre em contato pelo WhatsApp com Mariane Aguilera, <a href="https://wa.me/5543984157529" target="_blank" rel="noopener">+55 43 98415-7529</a>, ou com Marcelo Werle, <a href="https://wa.me/5543991199595" target="_blank" rel="noopener">+55 43 99119-9595</a>.</p></details>
         
         <details><summary>Como será o clima e o que devo levar na mala?</summary><p>Em julho, Londrina tem clima de inverno ameno e seco, com tardes agradáveis (média de 23 °C) e poucas chuvas. Como as manhãs e as noites são mais frias (mínimas em torno de 12 °C), recomendamos levar agasalhos.</p></details>
@@ -350,11 +351,10 @@ footer .flogo{width:200px;height:170px;margin:0 auto 1.2rem}
       <div class="es">
         <details><summary>¿Puedo transferir mi inscripción?</summary><p>Sí. Si deseas transferir tu inscripción a otra persona, ponte en contacto con la organización. Hacemos el cambio hasta una semana antes del evento.</p></details>
         <details><summary>¿Puedo pedir reembolso?</summary><p>No. La inscripción no es reembolsable, pero puede transferirse a otra persona.</p></details>
-        <details><summary>¿Cómo pago? (participantes de Brasil)</summary><p>La inscripción cuesta R$ 150, pagados vía Pix. Los datos del Pix están en el formulario de inscripción. El pago es al contado.</p></details>
         <details><summary>¿Habrá transmisión en vivo?</summary><p>No habrá transmisión en vivo. El evento será solamente presencial.</p></details>
         <details><summary>¿Qué incluye la inscripción?</summary><p>Incluye solamente el acceso a la conferencia durante los dos días. La alimentación no está incluida.</p></details>
         <details><summary>Alimentación</summary><p>El evento se realiza en el Aurora Shopping. El patio de comidas está en el 3.º piso: solo tienes que bajar por la escalera mecánica. En el centro comercial también está el Supermercado Muffato Aurora.</p></details>
-        <details><summary>Vivo fuera de Brasil. ¿Cómo pago?</summary><p>La inscripción internacional cuesta US$ 30, pagados por transferencia bancaria en dólares. Los datos para el pago están en el formulario de inscripción. Si tienes dificultades con el pago, comunícate por WhatsApp al <a href="https://wa.me/5543984157529" target="_blank" rel="noopener">+55 43 98415-7529</a> y habla con Mariane Aguilera. Ella te ayudará y te orientará para completar tu inscripción.</p></details>
+        <details><summary>Vivo fuera de Brasil. ¿Cómo pago?</summary><p>La inscripción internacional cuesta US$ 30, pagados al contado por transferencia ACH en dólares (de dólar a dólar). Los datos para el pago están en el formulario de inscripción. Si tienes dificultades con el pago, comunícate por WhatsApp al <a href="https://wa.me/5543984157529" target="_blank" rel="noopener">+55 43 98415-7529</a> y habla con Mariane Aguilera. Ella te ayudará y te orientará para completar tu inscripción.</p></details>
         <details><summary>Dudas sobre mi inscripción</summary><p>Comunícate por WhatsApp con Mariane Aguilera, <a href="https://wa.me/5543984157529" target="_blank" rel="noopener">+55 43 98415-7529</a>, o con Marcelo Werle, <a href="https://wa.me/5543991199595" target="_blank" rel="noopener">+55 43 99119-9595</a>.</p></details>
         
         <details><summary>¿Cómo será el clima y qué debo empacar?</summary><p>En julio, Londrina tiene un clima de invierno templado y seco, con tardes agradables (promedio de 23 °C) y pocas lluvias. Como las mañanas y las noches son más frías (mínimas alrededor de 12 °C), recomendamos llevar abrigo.</p></details>
